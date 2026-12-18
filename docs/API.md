@@ -91,6 +91,8 @@ Error responses return a JSON object with a machine-readable `error` code (and, 
 | `409`  | `not_pending`                 | `POST /v1/ngo-applications/:id/withdraw`                                    | The owner attempts to withdraw an application that is no longer in `PENDING` status.                           |
 | `403`  | `ngo_not_verified`            | `PATCH /v1/ngos/:id/profile`                                                | The NGO owner attempts to update the public profile of an NGO whose verification is not active.                |
 
+---
+
 ## Donors
 
 ### `GET /v1/donors/{address}/ngos`
